@@ -500,5 +500,54 @@
     <!-- 0={Filepath} -->
     <system:String x:Key="string_interp_gsNotValidShader">Ungültige m3gs-Datei: {0}. Datei ist kein gültiger kompilierter Shader.</system:String>
     <!-- 0={Filepath} -->
+    
+    <!-- MSVCPPDetector -->
+    <system:String x:Key="string_installingMicrosoftVisualCPPRedistributable">Installing Microsoft Visual C++ Redistributable</system:String>
+    <system:String x:Key="string_downloadingMicrosoftVisualCPPRedistributable">Downloading Microsoft Visual C++ Redistributable</system:String>
+
+    <!-- File deletion -->
+    <system:String x:Key="string_interp_fileInUseByProcesses">{0} konnte nicht gelöscht werden, da es in einem anderen Programm geöffnet ist: {1}. Schließe es und versuche es dann erneut.</system:String>
+    <!-- 0={file path}, 1={list of programs, like 'Mass Effect Legendary Edition (MassEffect3.exe, PID 1234)'} -->
+    <system:String x:Key="string_interp_fileInUseByUnknownProcess">{0} konnte nicht gelöscht werden, da die Datei in einem anderen Programm geöffnet ist. Schließe alle Programme, die es möglicherweise verwenden, wie z. B. das Spiel oder Modding-Tools, und versuche es dann erneut.</system:String>
+    <!-- 0={file path} -->
+
+    <!-- LinkerPatch Merge -->
+    <system:String x:Key="string_interp_linkerPatch_invalidManifest">Linker-Patch-Manifest {0} in {1} konnte nicht gelesen werden: {2}</system:String>
+    <!-- 0={manifest filename} 1={DLC folder name} 2={Error message} -->
+    <system:String x:Key="string_interp_linkerPatch_manifestWrongGame">Linker-Patch-Manifest {0} in {1} ist für {2}, aber diese Installation ist {3}.</system:String>
+    <!-- 0={manifest filename} 1={DLC folder name} 2={Game} 3={Game} -->
+    <system:String x:Key="string_interp_linkerPatch_invalidEntry">Patch {2} im Linker-Patch-Manifest {0} in {1} ist ungültig. Jeder Patch muss ein originalObject und einen patchPackage-Wert haben.</system:String>
+    <!-- 0={manifest filename} 1={DLC folder name} 2={Number of the patch in the manifest, starting at 1}. originalObject and patchPackage are names used in the manifest file, do not translate them -->
+    <system:String x:Key="string_interp_linkerPatch_invalidPackageName">Linker-Patch-Paket {0} in {1} (Manifest {2}) muss einen Dateinamen haben, der mit Patch_ beginnt und mit .pcc endet.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={manifest filename}. 'Patch_' is literal and case sensitive, do not translate it -->
+    <system:String x:Key="string_interp_linkerPatch_duplicateInDLC">{0} deklariert mehr als einen Linker-Patch für {1} (in {2} und {3}). Jedes Objekt kann nur einmal pro DLC-Mod gepatcht werden.</system:String>
+    <!-- 0={DLC folder name} 1={Object path, like SFXGame.SFXWeapon_Avenger} 2={manifest filename} 3={manifest filename} -->
+    <system:String x:Key="string_interp_linkerPatch_packageNotFound">Linker-Patch-Paket {0} wurde im LinkerPatches Ordner von {1} nicht gefunden. Es wird von {2} verwendet.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={manifest filename}. LinkerPatches is a folder name, do not translate it -->
+    <system:String x:Key="string_interp_linkerPatch_packageCouldNotBeOpened">Linker-Patch-Paket {0} in {1} konnte nicht geöffnet werden: {2}</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={Error message} -->
+    <system:String x:Key="string_interp_linkerPatch_packageWrongGame">Linker-Patch-Paket {0} in {1} ist ein {2}-Paket, muss aber ein {3}-Paket sein.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={Game} 3={Game} -->
+    <system:String x:Key="string_interp_linkerPatch_packageNotCooked">Linker-Patch-Paket {0} in {1} ist nicht als „cooked“ markiert. Patch-Pakete müssen das „Cooked“-Paket-Flag aufweisen.</system:String>
+    <!-- 0={package filename} 1={DLC folder name}. Cooked is the name of a package flag, do not translate it -->
+    <system:String x:Key="string_interp_linkerPatch_importsPatchPackage">Linker-Patch-Paket {0} in {1} importiert {2}, das sich ebenfalls innerhalb eines Linker-Patch-Pakets befindet. Da Patch-Pakete bei der Installation umbenannt werden, würde dieser Verweis ungültig werden. Objekte im selben Patch-Paket müssen direkt referenziert werden, nicht über Importe.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={Object path, like Patch_Foo.SomeObject} -->
+    <system:String x:Key="string_interp_linkerPatch_missingPatchObject">Linker-Patch-Paket {0} in {1} enthält nicht {2}. Das Patch-Objekt muss sich im Patch-Paket im selben Pfad befinden wie das Objekt, das es ersetzt.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={Object path, like GUI_SF_Splash.Splash_I2} -->
+    <system:String x:Key="string_interp_linkerPatch_levelObjectNotAllowed">{0} kann nicht mittels Linker-Patch modifiziert werden, da es Teil eines Levels ist. Es wird durch {1} in {2} modifiziert. Objekte innerhalb eines Levels (TheWorld) können nicht durch Linker-Patches ersetzt werden.</system:String>
+    <!-- 0={Object path, like BioP_MPCommon.TheWorld.PersistentLevel.SeqAct_Log_3} 1={DLC folder name} 2={manifest filename}. TheWorld is an object name, do not translate it -->
+    <system:String x:Key="string_interp_linkerPatch_originalNotFound">{0} konnte in den Spieldateien nicht gefunden werden. Es wird durch {1} in {2} gepatcht.</system:String>
+    <!-- 0={Object path, like SFXGame.SFXWeapon_Avenger} 1={DLC folder name} 2={manifest filename} -->
+    <system:String x:Key="string_interp_linkerPatch_classMismatch">{0} ist ein {1}, aber sein Linker-Patch {2} aus {4} ist ein {3}. Ein Patch muss die gleiche Klasse haben wie das Objekt, das er ersetzt.</system:String>
+    <!-- 0={Object path, like SFXGame.SFXWeapon_Avenger} 1={Class name} 2={Patch package filename and object path} 3={Class name} 4={DLC folder name} -->
+    <system:String x:Key="string_interp_linkerPatch_outputNameCollision">Linker-Patch-Paket {0} würde sowohl von {1} als auch von {2} installiert werden. Eines der Patch-Pakete muss umbenannt werden.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={DLC folder name} -->
+    <system:String x:Key="string_interp_linkerPatch_collidesWithGamePackage">Linker-Patch-Paket {0} aus {1} hat den gleichen Namen wie ein Paket, das bereits im Spiel vorhanden ist ({2}), daher würde es niemals geladen werden. Das Patch-Paket muss umbenannt werden.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={File path} -->
+    <system:String x:Key="string_interp_linkerPatch_packageDeclaresNetObjects">Linker-Patch-Paket {0} in {1} deklariert {2} Net-Objekt(e). Patch-Pakete dürfen nicht am Netzwerkbetrieb teilnehmen; daher muss die Anzahl ihrer Net-Objekte 0 betragen.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={Number of objects} -->
+    <system:String x:Key="string_interp_linkerPatch_exportHasNetIndex">Das Linker-Patch-Paket {0} in {1} enthält {2}, das einen NetIndex von {3} aufweist. Patch-Pakete dürfen nicht am Netzwerkbetrieb teilnehmen; daher muss jedes darin enthaltene Objekt einen NetIndex von -1 haben.</system:String>
+    <!-- 0={package filename} 1={DLC folder name} 2={Object path, like GUI_SF_Splash.Splash_I2} 3={Number}. NetIndex is the name of a value in the package, do not translate it -->
+
 
 </ResourceDictionary>
